@@ -3,7 +3,7 @@
 
 Summary:	X terminal emulator for Xfce desktop environment
 Name:		xfce4-terminal
-Version:	1.2.0
+Version:	1.2.1
 Release:	1
 Group:		Terminals
 License:	GPLv2+
